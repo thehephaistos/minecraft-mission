@@ -1,0 +1,19 @@
+# Unity generated folders
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+
+# IDE and solution files Unity regenerates
+/.vs/
+/.idea/
+*.csproj
+*.sln
+*.user
+
+# macOS
+.DS_Store

@@ -4,7 +4,8 @@
 decided list of what is restored when the player comes back. Follow it when implementing
 save/restore; do not re-decide it.
 
-Switch sleep suspends the game with memory intact, so the case this list covers is the game being closed.
+The quit-moments capture treats Switch sleep as a quit moment like any other, so this list covers
+it too: every case is the game being closed, then relaunched.
 
 ### Restore
 
@@ -12,9 +13,15 @@ Switch sleep suspends the game with memory intact, so the case this list covers 
 - `chestsOpened`: otherwise chests can be looted twice.
 - `enemiesDefeated`: drives mission completion; `Score` is recomputed from it.
 - `currentHealth`: otherwise quitting and reloading is a free full heal.
-- Last safe grounded position: a NEW value, not an existing field. Save the last position
-  where the player was grounded and not near the pit, never the raw `playerPosition`, so
-  nobody resumes mid-fall over the pit. If none was recorded yet, use `spawnPosition`.
+- Resume position: a NEW value, not an existing field. It is chosen by what the player was
+  doing at the quit, not by the zone, and is never a raw mid-air `playerPosition`:
+  - On the ground (walking, fighting, opening a chest): the position at the quit, including
+    on a pit ledge or rim.
+  - Mid-jump: the same X and Z at the height of the ground below.
+  - Mid-fall in a pit (the pit rule): that pit's fixed safe point, Pit A SRP-03 (58, 10, 22)
+    or Pit B SRP-05 (132, 4, 62), with health unchanged. The player does not die, because
+    the captured quits are phone calls, sleeps and shutdowns, not the player's choice.
+  - If no position was recorded yet, use `spawnPosition`.
 - `phase`, only when it is `Dead`: nothing re-derives it, so a failed mission would come back alive.
 
 ### Do not save
@@ -38,9 +45,21 @@ Switch sleep suspends the game with memory intact, so the case this list covers 
 - Apply the saved position to `playerTransform`, not `playerPosition`; `SyncPlayerPosition()`
   overwrites `playerPosition` from the transform every frame.
 
+### Resume cases
+
+`Assets/Tests/EditMode/ResumeCaseTests.cs` holds 20 EditMode tests, RC-01 to RC-20, one per
+captured quit moment. Each checks loot, chests, enemies defeated, health, position and state.
+They call `MissionResume.Resolve()` in `Assets/Scripts/MissionResume.cs`, a stub that throws
+`NotImplementedException`, so all 20 fail until the save code exists. Do not change an
+expected value to make a test pass.
+
 ### Not decided yet
+
+- Nine cases carry the category `OpenQuestion` (RC-01, 02, 05, 06, 07, 08, 14, 19, 20): the
+  capture cannot show whether a zone safe point (SRP-01, 02, 04 or 06) applies, so they
+  expect the default position until the gameplay team answers.
 
 - `Dead` has no way out in the code, so a restored `Dead` mission cannot be retried until
   something resets the save.
-- Closing the game mid-fall or mid-combat resumes the player safe in `Exploring`, which
-  escapes the fall or the fight. Accepted for now; the gameplay team may want to close it.
+- Closing the game mid-combat resumes the player safe in `Exploring`, which escapes the
+  fight. Accepted for now; the gameplay team may want to close it.
