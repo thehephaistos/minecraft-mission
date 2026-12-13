@@ -45,13 +45,53 @@ it too: every case is the game being closed, then relaunched.
 - Apply the saved position to `playerTransform`, not `playerPosition`; `SyncPlayerPosition()`
   overwrites `playerPosition` from the transform every frame.
 
+### When to save
+
+`MissionAutosave` (same GameObject as `MissionStateMachine`) writes on these moments and nowhere
+else, at most once per frame:
+
+- Loot picked up, chest opened, enemy defeated: each is permanent progress on the save list.
+- Combat ends (`Combat` -> `Exploring`): keeps the health the fight cost.
+- Healed: otherwise a crash takes the heal back.
+- Player dies: `Dead` is the one saved phase; without it a failed mission comes back alive.
+- Every 30 s while grounded and `Exploring`: bounds lost position; waits while airborne, falling or in combat.
+- `SavePlatform.OnSuspending`, any reason, any motion state: the last chance before the platform
+  closes the game. Synchronous, inside the handler (tightest budget 0.5 s). Skipped only if the
+  mission has not started or nothing changed since the last save.
+
+Not on a hit, not every frame.
+
+### Write order
+
+Only through `SavePlatform` (no `System.IO` in gameplay code), always in this order:
+
+1. Build all bytes in memory (`MissionSaveFormat`: version, length, payload, CRC-32).
+2. `WriteBytes(TempSaveFileName, bytes)`
+3. `Move(TempSaveFileName, LiveSaveFileName, overwrite: true)`
+4. `Commit()`
+
+Never `WriteBytes` to the live file. If a step throws, stop there; never delete the live file.
+
+### Load rules
+
+- Read only the live file; delete a leftover temp file, never read or promote it.
+- Trust nothing before the version, length and checksum all pass. A missing or invalid save
+  means start the mission fresh with a logged warning, never an exception.
+- The save holds the raw position plus motion state and mission zone; `MissionResume` turns
+  them into the resume position at load. A mid-air save it cannot place (no zone, or no ground
+  height) resumes at `spawnPosition`.
+- The zone and the ground height under a jump come from outside: `IMissionZoneProvider` and
+  `IGroundHeightProvider` on `MissionAutosave`. The built-in ground heights know only the rope
+  bridge deck, Y = 18.
+
 ### Resume cases
 
 `Assets/Tests/EditMode/ResumeCaseTests.cs` holds 20 EditMode tests, RC-01 to RC-20, one per
 captured quit moment. Each checks loot, chests, enemies defeated, health, position and state.
-They call `MissionResume.Resolve()` in `Assets/Scripts/MissionResume.cs`, a stub that throws
-`NotImplementedException`, so all 20 fail until the save code exists. Do not change an
-expected value to make a test pass.
+They call `MissionResume.Resolve()` in `Assets/Scripts/MissionResume.cs`, the same resume rules
+a loaded save goes through, and all 20 pass. Do not change an expected value to make a test
+pass. `MissionSaveTests.cs` beside it covers saving, cut-off writes, corrupt files, the
+autosave moments and suspend.
 
 ### Not decided yet
 
