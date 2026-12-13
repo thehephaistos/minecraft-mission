@@ -25,7 +25,7 @@ namespace MissionSlice.Tests
     /// condition. No row does. Cases where the row points at such a condition without settling
     /// it carry the category "OpenQuestion" and a comment saying what is missing.
     ///
-    /// All 20 fail until MissionResume.Resolve is implemented.
+    /// MissionResume.Resolve implements these rules; all 20 are expected to pass.
     /// </summary>
     public class ResumeCaseTests
     {
@@ -103,7 +103,7 @@ namespace MissionSlice.Tests
                     Health = 20,
                     Position = new Vector3(-52f, 12f, 4.5f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -141,7 +141,7 @@ namespace MissionSlice.Tests
                     Health = 20,
                     Position = new Vector3(-44.25f, 12f, 6.1f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -175,7 +175,7 @@ namespace MissionSlice.Tests
                     Health = 15,
                     Position = new Vector3(-33.8f, 12f, 9.4f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -208,7 +208,7 @@ namespace MissionSlice.Tests
                     Health = 15,
                     Position = new Vector3(-24.6f, 12f, 11.2f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -246,7 +246,7 @@ namespace MissionSlice.Tests
                     Health = 17,
                     Position = new Vector3(-16.4f, 18f, 12.75f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -286,7 +286,7 @@ namespace MissionSlice.Tests
                     Health = 17,
                     Position = new Vector3(8.35f, 18f, 14.2f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -327,7 +327,7 @@ namespace MissionSlice.Tests
                     Health = 11,
                     Position = new Vector3(31.1f, 18f, 16.8f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -366,7 +366,7 @@ namespace MissionSlice.Tests
                     Health = 14,
                     Position = new Vector3(46.5f, 18f, 19.3f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -400,7 +400,7 @@ namespace MissionSlice.Tests
                     Health = 14,
                     Position = new Vector3(56.2f, 10f, 21.9f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -434,7 +434,7 @@ namespace MissionSlice.Tests
                     Health = 14,
                     Position = new Vector3(58f, 10f, 22f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -467,7 +467,7 @@ namespace MissionSlice.Tests
                     Health = 9,
                     Position = new Vector3(88.4f, 10f, 25.6f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -500,7 +500,7 @@ namespace MissionSlice.Tests
                     Health = 13,
                     Position = new Vector3(97.3f, 4f, 31.5f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -533,7 +533,7 @@ namespace MissionSlice.Tests
                     Health = 13,
                     Position = new Vector3(104.8f, 3f, 38.2f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -571,7 +571,7 @@ namespace MissionSlice.Tests
                     Health = 8,
                     Position = new Vector3(112.6f, 2.5f, 44.75f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -605,7 +605,7 @@ namespace MissionSlice.Tests
                     Health = 10,
                     Position = new Vector3(126.9f, 2f, 55.4f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -638,7 +638,7 @@ namespace MissionSlice.Tests
                     Health = 6,
                     Position = new Vector3(133.4f, 4f, 63.1f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -672,7 +672,7 @@ namespace MissionSlice.Tests
                     Health = 4,
                     Position = new Vector3(132f, 4f, 62f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -705,7 +705,7 @@ namespace MissionSlice.Tests
                     Health = 9,
                     Position = new Vector3(146.2f, 6f, 70.3f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -742,7 +742,7 @@ namespace MissionSlice.Tests
                     Health = 9,
                     Position = new Vector3(158.75f, 5.5f, 78.6f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
@@ -781,7 +781,7 @@ namespace MissionSlice.Tests
                     Health = 7,
                     Position = new Vector3(171.4f, 5f, 85.2f),
                     IsAlive = true,
-                    Phase = ResumePhase.Exploring,
+                    Phase = MissionPhase.Exploring,
                     EngagedEnemies = new string[0],
                     IsFalling = false,
                 })
