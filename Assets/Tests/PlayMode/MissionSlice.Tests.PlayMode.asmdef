@@ -1,0 +1,21 @@
+{
+    "name": "MissionSlice.Tests.PlayMode",
+    "rootNamespace": "MissionSlice.Tests",
+    "references": [
+        "UnityEngine.TestRunner",
+        "MissionSlice"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
