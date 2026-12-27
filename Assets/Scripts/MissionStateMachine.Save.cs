@@ -31,6 +31,29 @@ public partial class MissionStateMachine
 
     public Vector3 SpawnPosition => spawnPosition;
 
+    // ---- read-only views for the scene objects, the on-screen state panel and the tests ----
+
+    public int CurrentHealth => currentHealth;
+
+    public int MaxHealth => maxHealth;
+
+    public bool IsGrounded => isGrounded;
+
+    public bool IsNearPit => isNearPit;
+
+    public bool IsFalling => isFalling;
+
+    public bool IsLootPickedUp(string lootId) => lootPickedUp.Contains(lootId);
+
+    public bool IsChestOpen(string chestId) => chestsOpened.TryGetValue(chestId, out bool isOpen) && isOpen;
+
+    public bool IsEnemyDefeated(string enemyId) => enemiesDefeated.Contains(enemyId);
+
+    public bool IsEnemyEngaged(string enemyId) => engagedEnemies.Contains(enemyId);
+
+    /// <summary>Ids of the enemies currently engaged, sorted. Empty right after a load.</summary>
+    public string[] EngagedEnemyIds => SortedIds(engagedEnemies);
+
     /// <summary>
     /// Motion state derived from what the state machine tracks. It has no "Jumping" or
     /// "Opening Chest" state: airborne and not going into a pit counts as Jumping, and

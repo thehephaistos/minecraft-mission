@@ -1,0 +1,563 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="64" result="Passed" total="64" passed="64" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.1428262">
+  <test-suite type="TestSuite" id="1000" name="minecraft" fullname="minecraft" runstate="Runnable" testcasecount="64" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.142826" total="64" passed="64" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="EditMode" />
+    </properties>
+    <test-suite type="Assembly" id="1072" name="MissionSlice.Tests.EditMode.dll" fullname="/Users/Shared/minecraft-mission-alt/Library/ScriptAssemblies/MissionSlice.Tests.EditMode.dll" runstate="Runnable" testcasecount="64" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.138568" total="64" passed="64" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="96114" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="EditMode" />
+        <property name="EditorOnly" value="True" />
+      </properties>
+      <test-suite type="TestSuite" id="1073" name="MissionSlice" fullname="MissionSlice" runstate="Runnable" testcasecount="64" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.138309" total="64" passed="64" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1074" name="Tests" fullname="MissionSlice.Tests" runstate="Runnable" testcasecount="64" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.138068" total="64" passed="64" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1001" name="MissionSaveTests" fullname="MissionSlice.Tests.MissionSaveTests" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" testcasecount="43" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.128101" total="43" passed="43" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1019" name="Autosave_ChestOpened_WritesExactlyOneSave" fullname="MissionSlice.Tests.MissionSaveTests.Autosave_ChestOpened_WritesExactlyOneSave" methodname="Autosave_ChestOpened_WritesExactlyOneSave" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1728931078" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.022277" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1021" name="Autosave_CombatEnds_WritesExactlyOneSave" fullname="MissionSlice.Tests.MissionSaveTests.Autosave_CombatEnds_WritesExactlyOneSave" methodname="Autosave_CombatEnds_WritesExactlyOneSave" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="707517958" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.002889" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Combat
+[MissionSlice] Combat -> Exploring
+]]></output>
+            </test-case>
+            <test-case id="1020" name="Autosave_EnemyDefeated_WritesExactlyOneSave" fullname="MissionSlice.Tests.MissionSaveTests.Autosave_EnemyDefeated_WritesExactlyOneSave" methodname="Autosave_EnemyDefeated_WritesExactlyOneSave" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="733190966" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001408" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1024" name="Autosave_Every30Seconds_WhileGroundedAndExploring" fullname="MissionSlice.Tests.MissionSaveTests.Autosave_Every30Seconds_WhileGroundedAndExploring" methodname="Autosave_Every30Seconds_WhileGroundedAndExploring" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="321696751" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001900" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1022" name="Autosave_Healed_WritesExactlyOneSave" fullname="MissionSlice.Tests.MissionSaveTests.Autosave_Healed_WritesExactlyOneSave" methodname="Autosave_Healed_WritesExactlyOneSave" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="904151238" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001245" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1018" name="Autosave_LootPickedUp_WritesExactlyOneSave" fullname="MissionSlice.Tests.MissionSaveTests.Autosave_LootPickedUp_WritesExactlyOneSave" methodname="Autosave_LootPickedUp_WritesExactlyOneSave" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1726095716" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001530" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Unknown loot id 'LOOT-99'.
+]]></output>
+            </test-case>
+            <test-case id="1023" name="Autosave_PlayerDies_WritesExactlyOneSave_AndDeadComesBackDead" fullname="MissionSlice.Tests.MissionSaveTests.Autosave_PlayerDies_WritesExactlyOneSave_AndDeadComesBackDead" methodname="Autosave_PlayerDies_WritesExactlyOneSave_AndDeadComesBackDead" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1365250535" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.002210" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Dead
+]]></output>
+            </test-case>
+            <test-case id="1028" name="AutosaveTimer_DoesNotFire_InCombat" fullname="MissionSlice.Tests.MissionSaveTests.AutosaveTimer_DoesNotFire_InCombat" methodname="AutosaveTimer_DoesNotFire_InCombat" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1725887111" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001089" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Combat
+]]></output>
+            </test-case>
+            <test-case id="1026" name="AutosaveTimer_DoesNotFire_WhileAirborne" fullname="MissionSlice.Tests.MissionSaveTests.AutosaveTimer_DoesNotFire_WhileAirborne" methodname="AutosaveTimer_DoesNotFire_WhileAirborne" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1963296686" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001087" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1027" name="AutosaveTimer_DoesNotFire_WhileFalling" fullname="MissionSlice.Tests.MissionSaveTests.AutosaveTimer_DoesNotFire_WhileFalling" methodname="AutosaveTimer_DoesNotFire_WhileFalling" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="159157487" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001070" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Falling
+]]></output>
+            </test-case>
+            <test-case id="1025" name="AutosaveTimer_RestartsAfterAnySave" fullname="MissionSlice.Tests.MissionSaveTests.AutosaveTimer_RestartsAfterAnySave" methodname="AutosaveTimer_RestartsAfterAnySave" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="2001070282" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001081" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1015" name="CorruptedLiveFile_Empty_LoadsAsFresh" fullname="MissionSlice.Tests.MissionSaveTests.CorruptedLiveFile_Empty_LoadsAsFresh" methodname="CorruptedLiveFile_Empty_LoadsAsFresh" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1068333841" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.002826" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] Mission save is invalid (file is too short to be a save (0 bytes)); starting the mission fresh.
+[MissionSave] Mission save is invalid (file is too short to be a save (0 bytes)); starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1013" name="CorruptedLiveFile_FlippedByte_LoadsAsFresh" fullname="MissionSlice.Tests.MissionSaveTests.CorruptedLiveFile_FlippedByte_LoadsAsFresh" methodname="CorruptedLiveFile_FlippedByte_LoadsAsFresh" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="40872087" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.003866" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] Mission save is invalid (unknown format version 254 (expected 1)); starting the mission fresh.
+[MissionSave] Mission save is invalid (length mismatch: header says 65370 bytes, file has 90); starting the mission fresh.
+[MissionSave] Mission save is invalid (checksum mismatch); starting the mission fresh.
+[MissionSave] Mission save is invalid (checksum mismatch); starting the mission fresh.
+[MissionSave] Mission save is invalid (checksum mismatch); starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1014" name="CorruptedLiveFile_Truncated_LoadsAsFresh" fullname="MissionSlice.Tests.MissionSaveTests.CorruptedLiveFile_Truncated_LoadsAsFresh" methodname="CorruptedLiveFile_Truncated_LoadsAsFresh" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="573902979" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.003768" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] Mission save is invalid (file is too short to be a save (1 bytes)); starting the mission fresh.
+[MissionSave] Mission save is invalid (file is too short to be a save (7 bytes)); starting the mission fresh.
+[MissionSave] Mission save is invalid (file is too short to be a save (11 bytes)); starting the mission fresh.
+[MissionSave] Mission save is invalid (length mismatch: header says 90 bytes, file has 45); starting the mission fresh.
+[MissionSave] Mission save is invalid (length mismatch: header says 90 bytes, file has 89); starting the mission fresh.
+[MissionSave] Mission save is invalid (length mismatch: header says 90 bytes, file has 45); starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1043" name="End_UnsubscribesFromOnSuspending_AndFromTheStateMachine" fullname="MissionSlice.Tests.MissionSaveTests.End_UnsubscribesFromOnSuspending_AndFromTheStateMachine" methodname="End_UnsubscribesFromOnSuspending_AndFromTheStateMachine" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="357982547" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001016" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1046" name="FreshSaveSize_IsReported" fullname="MissionSlice.Tests.MissionSaveTests.FreshSaveSize_IsReported" methodname="FreshSaveSize_IsReported" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="103046363" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001820" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[MISSION-SAVE-MEASUREMENT emptySaveSizeBytes=34
+MISSION-SAVE-MEASUREMENT emptySaveSizeBytes=34
+]]></output>
+            </test-case>
+            <test-case id="1029" name="HitInCombat_WritesNoSave" fullname="MissionSlice.Tests.MissionSaveTests.HitInCombat_WritesNoSave" methodname="HitInCombat_WritesNoSave" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="64698701" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001062" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Combat
+]]></output>
+            </test-case>
+            <test-case id="1016" name="LiveFile_WithOtherVersionOrExtraBytes_LoadsAsFresh" fullname="MissionSlice.Tests.MissionSaveTests.LiveFile_WithOtherVersionOrExtraBytes_LoadsAsFresh" methodname="LiveFile_WithOtherVersionOrExtraBytes_LoadsAsFresh" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1735800518" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.004791" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] Mission save is invalid (unknown format version 2 (expected 1)); starting the mission fresh.
+[MissionSave] Mission save is invalid (length mismatch: header says 90 bytes, file has 91); starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1038" name="MidAirSave_ThatCannotBePlaced_ResumesAtSpawn_NeverMidAir" fullname="MissionSlice.Tests.MissionSaveTests.MidAirSave_ThatCannotBePlaced_ResumesAtSpawn_NeverMidAir" methodname="MidAirSave_ThatCannotBePlaced_ResumesAtSpawn_NeverMidAir" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="55017640" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.002904" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Falling
+[MissionSave] Resume position cannot be placed (falling, but mission zone '' is neither 'Pit A' nor 'Pit B', so the pit safe point is unknown); using the spawn position.
+[MissionSave] Resume position cannot be placed (jumping, but the ground height below is unknown in mission zone ''); using the spawn position.
+]]></output>
+            </test-case>
+            <test-case id="1017" name="MissingSave_LoadsAsFresh_AndALeftoverTempAloneIsRemoved" fullname="MissionSlice.Tests.MissionSaveTests.MissingSave_LoadsAsFresh_AndALeftoverTempAloneIsRemoved" methodname="MissingSave_LoadsAsFresh_AndALeftoverTempAloneIsRemoved" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1593990576" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000821" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1032" name="Relaunch_RestoresTheSaveList_AfterAwake_OnThePlayerTransform" fullname="MissionSlice.Tests.MissionSaveTests.Relaunch_RestoresTheSaveList_AfterAwake_OnThePlayerTransform" methodname="Relaunch_RestoresTheSaveList_AfterAwake_OnThePlayerTransform" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1797759245" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.002163" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Combat
+]]></output>
+            </test-case>
+            <test-case id="1012" name="SaveAfterACutOff_WorksAgain" fullname="MissionSlice.Tests.MissionSaveTests.SaveAfterACutOff_WorksAgain" methodname="SaveAfterACutOff_WorksAgain" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="2117752477" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.002687" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] Save failed at WriteBytes; the previous save is untouched. SimulatedShutdownException: Simulated shutdown while writing 'mission_save.tmp': 5 of 90 bytes written.
+]]></output>
+            </test-case>
+            <test-case id="1047" name="SaveAndQuitMoment_ResolveWithTheSameRules" fullname="MissionSlice.Tests.MissionSaveTests.SaveAndQuitMoment_ResolveWithTheSameRules" methodname="SaveAndQuitMoment_ResolveWithTheSameRules" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1885602472" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000655" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1003" name="SaveBytes_StartWithVersion_CarryLength_AndChecksum" fullname="MissionSlice.Tests.MissionSaveTests.SaveBytes_StartWithVersion_CarryLength_AndChecksum" methodname="SaveBytes_StartWithVersion_CarryLength_AndChecksum" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1921850801" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000654" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1002" name="SaveThenLoad_ReturnsTheSameRecord" fullname="MissionSlice.Tests.MissionSaveTests.SaveThenLoad_ReturnsTheSameRecord" methodname="SaveThenLoad_ReturnsTheSameRecord" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="2044813460" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000718" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1007" name="SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved" fullname="MissionSlice.Tests.MissionSaveTests.SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.006898" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1004" name="SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved(&quot;zero bytes&quot;)" fullname="MissionSlice.Tests.MissionSaveTests.SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved(&quot;zero bytes&quot;)" methodname="SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1577169831" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.002179" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[MissionSave] Save failed at WriteBytes; the previous save is untouched. SimulatedShutdownException: Simulated shutdown while writing 'mission_save.tmp': 0 of 98 bytes written.
+]]></output>
+              </test-case>
+              <test-case id="1005" name="SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved(&quot;half&quot;)" fullname="MissionSlice.Tests.MissionSaveTests.SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved(&quot;half&quot;)" methodname="SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="401742310" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001383" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[MissionSave] Save failed at WriteBytes; the previous save is untouched. SimulatedShutdownException: Simulated shutdown while writing 'mission_save.tmp': 49 of 98 bytes written.
+]]></output>
+              </test-case>
+              <test-case id="1006" name="SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved(&quot;one byte short&quot;)" fullname="MissionSlice.Tests.MissionSaveTests.SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved(&quot;one byte short&quot;)" methodname="SecondSaveCutOff_FirstSaveStillLoadsIntact_AndTempIsRemoved" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1118057428" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001312" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[MissionSave] Save failed at WriteBytes; the previous save is untouched. SimulatedShutdownException: Simulated shutdown while writing 'mission_save.tmp': 97 of 98 bytes written.
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-case id="1030" name="SeveralTriggersInOneFrame_MakeOneWrite" fullname="MissionSlice.Tests.MissionSaveTests.SeveralTriggersInOneFrame_MakeOneWrite" methodname="SeveralTriggersInOneFrame_MakeOneWrite" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="237326479" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001198" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1042" name="Suspend_ClearsThePendingAutosave_SoTheFrameStillMakesOneWrite" fullname="MissionSlice.Tests.MissionSaveTests.Suspend_ClearsThePendingAutosave_SoTheFrameStillMakesOneWrite" methodname="Suspend_ClearsThePendingAutosave_SoTheFrameStillMakesOneWrite" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1097778807" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001040" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1036" name="Suspend_MidFall_BeforeTheStateMachineHasEnteredFalling_StillCountsAsAPitFall" fullname="MissionSlice.Tests.MissionSaveTests.Suspend_MidFall_BeforeTheStateMachineHasEnteredFalling_StillCountsAsAPitFall" methodname="Suspend_MidFall_BeforeTheStateMachineHasEnteredFalling_StillCountsAsAPitFall" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1822482022" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001233" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1035" name="Suspend_MidFall_Saves_AndTheLoadResolvesToThePitSafePoint" fullname="MissionSlice.Tests.MissionSaveTests.Suspend_MidFall_Saves_AndTheLoadResolvesToThePitSafePoint" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" testcasecount="2" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.004758" total="2" passed="2" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1033" name="Suspend_MidFall_Saves_AndTheLoadResolvesToThePitSafePoint(&quot;Pit A&quot;,58.0f,10.0f,22.0f)" fullname="MissionSlice.Tests.MissionSaveTests.Suspend_MidFall_Saves_AndTheLoadResolvesToThePitSafePoint(&quot;Pit A&quot;,58.0f,10.0f,22.0f)" methodname="Suspend_MidFall_Saves_AndTheLoadResolvesToThePitSafePoint" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="268067322" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.002213" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Falling
+]]></output>
+              </test-case>
+              <test-case id="1034" name="Suspend_MidFall_Saves_AndTheLoadResolvesToThePitSafePoint(&quot;Pit B&quot;,132.0f,4.0f,62.0f)" fullname="MissionSlice.Tests.MissionSaveTests.Suspend_MidFall_Saves_AndTheLoadResolvesToThePitSafePoint(&quot;Pit B&quot;,132.0f,4.0f,62.0f)" methodname="Suspend_MidFall_Saves_AndTheLoadResolvesToThePitSafePoint" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="198174007" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001719" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Falling
+]]></output>
+              </test-case>
+            </test-suite>
+            <test-case id="1037" name="Suspend_MidJump_OnTheRopeBridge_ResolvesToTheDeckHeight" fullname="MissionSlice.Tests.MissionSaveTests.Suspend_MidJump_OnTheRopeBridge_ResolvesToTheDeckHeight" methodname="Suspend_MidJump_OnTheRopeBridge_ResolvesToTheDeckHeight" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="2141950151" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001152" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1039" name="Suspend_SavesOnEveryReason_InEveryMotionState" fullname="MissionSlice.Tests.MissionSaveTests.Suspend_SavesOnEveryReason_InEveryMotionState" methodname="Suspend_SavesOnEveryReason_InEveryMotionState" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1550708457" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.011049" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Combat
+[MissionSave] Resume position cannot be placed (jumping, but the ground height below is unknown in mission zone 'Pit B'); using the spawn position.
+[MissionSlice] Exploring -> Falling
+[MissionSlice] Exploring -> Combat
+[MissionSave] Resume position cannot be placed (jumping, but the ground height below is unknown in mission zone 'Pit B'); using the spawn position.
+[MissionSlice] Exploring -> Falling
+[MissionSlice] Exploring -> Combat
+[MissionSave] Resume position cannot be placed (jumping, but the ground height below is unknown in mission zone 'Pit B'); using the spawn position.
+[MissionSlice] Exploring -> Falling
+[MissionSlice] Exploring -> Combat
+[MissionSave] Resume position cannot be placed (jumping, but the ground height below is unknown in mission zone 'Pit B'); using the spawn position.
+[MissionSlice] Exploring -> Falling
+]]></output>
+            </test-case>
+            <test-case id="1040" name="Suspend_WritesNothing_BeforeTheMissionHasStarted" fullname="MissionSlice.Tests.MissionSaveTests.Suspend_WritesNothing_BeforeTheMissionHasStarted" methodname="Suspend_WritesNothing_BeforeTheMissionHasStarted" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="794692887" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000880" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+            </test-case>
+            <test-case id="1041" name="Suspend_WritesNothing_WhenNothingChangedSinceTheLastSave" fullname="MissionSlice.Tests.MissionSaveTests.Suspend_WritesNothing_WhenNothingChangedSinceTheLastSave" methodname="Suspend_WritesNothing_WhenNothingChangedSinceTheLastSave" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="736940662" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001260" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1044" name="SuspendSave_FailedWrite_KeepsTheLastGoodSave_AndDoesNotThrow" fullname="MissionSlice.Tests.MissionSaveTests.SuspendSave_FailedWrite_KeepsTheLastGoodSave_AndDoesNotThrow" methodname="SuspendSave_FailedWrite_KeepsTheLastGoodSave_AndDoesNotThrow" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="939825003" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.002512" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSave] Save failed at WriteBytes; the previous save is untouched. SimulatedShutdownException: Simulated shutdown while writing 'mission_save.tmp': 10 of 42 bytes written.
+]]></output>
+            </test-case>
+            <test-case id="1045" name="SuspendSave_FinishesWellInsideTheTightestBudget" fullname="MissionSlice.Tests.MissionSaveTests.SuspendSave_FinishesWellInsideTheTightestBudget" methodname="SuspendSave_FinishesWellInsideTheTightestBudget" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1778537573" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.010347" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[MissionSlice] Exploring -> Falling
+MISSION-SAVE-MEASUREMENT fullSaveSizeBytes=297 suspendSaveSeconds first=0.000245 median=0.000250 worst=0.000309 runs=25 budget=0.5
+MISSION-SAVE-MEASUREMENT fullSaveSizeBytes=297 suspendSaveSeconds first=0.000245 median=0.000250 worst=0.000309 runs=25 budget=0.5
+]]></output>
+            </test-case>
+            <test-case id="1031" name="Triggers_BeforeTheFrameEnds_WriteNothingYet" fullname="MissionSlice.Tests.MissionSaveTests.Triggers_BeforeTheFrameEnds_WriteNothingYet" methodname="Triggers_BeforeTheFrameEnds_WriteNothingYet" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1366940959" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000884" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-suite type="ParameterizedMethod" id="1011" name="VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh" fullname="MissionSlice.Tests.MissionSaveTests.VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" testcasecount="3" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.005420" total="3" passed="3" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1008" name="VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh(&quot;zero bytes&quot;)" fullname="MissionSlice.Tests.MissionSaveTests.VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh(&quot;zero bytes&quot;)" methodname="VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="1230262665" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001686" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[MissionSave] Save failed at WriteBytes; the previous save is untouched. SimulatedShutdownException: Simulated shutdown while writing 'mission_save.tmp': 0 of 90 bytes written.
+[MissionSave] No mission save found; starting the mission fresh.
+[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+              </test-case>
+              <test-case id="1009" name="VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh(&quot;half&quot;)" fullname="MissionSlice.Tests.MissionSaveTests.VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh(&quot;half&quot;)" methodname="VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="142442992" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001502" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[MissionSave] Save failed at WriteBytes; the previous save is untouched. SimulatedShutdownException: Simulated shutdown while writing 'mission_save.tmp': 45 of 90 bytes written.
+[MissionSave] No mission save found; starting the mission fresh.
+[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+              </test-case>
+              <test-case id="1010" name="VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh(&quot;one byte short&quot;)" fullname="MissionSlice.Tests.MissionSaveTests.VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh(&quot;one byte short&quot;)" methodname="VeryFirstSaveCutOff_LeavesNoLiveFile_AndLoadsAsFresh" classname="MissionSlice.Tests.MissionSaveTests" runstate="Runnable" seed="220841213" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001387" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+                <output><![CDATA[[MissionSave] Save failed at WriteBytes; the previous save is untouched. SimulatedShutdownException: Simulated shutdown while writing 'mission_save.tmp': 89 of 90 bytes written.
+[MissionSave] No mission save found; starting the mission fresh.
+[MissionSave] No mission save found; starting the mission fresh.
+]]></output>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1048" name="ResumeCaseTests" fullname="MissionSlice.Tests.ResumeCaseTests" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.004083" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-suite type="ParameterizedMethod" id="1069" name="Resume" fullname="MissionSlice.Tests.ResumeCaseTests.Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.003254" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+              <properties />
+              <test-case id="1049" name="RC-01" fullname="MissionSlice.Tests.ResumeCaseTests.RC-01" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1055614468" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.001347" asserts="0">
+                <properties>
+                  <property name="Category" value="OpenQuestion" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1050" name="RC-02" fullname="MissionSlice.Tests.ResumeCaseTests.RC-02" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="52964466" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000055" asserts="0">
+                <properties>
+                  <property name="Category" value="OpenQuestion" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1051" name="RC-03" fullname="MissionSlice.Tests.ResumeCaseTests.RC-03" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="333681965" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000041" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1052" name="RC-04" fullname="MissionSlice.Tests.ResumeCaseTests.RC-04" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1659893640" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000044" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1053" name="RC-05" fullname="MissionSlice.Tests.ResumeCaseTests.RC-05" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1520791307" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000038" asserts="0">
+                <properties>
+                  <property name="Category" value="OpenQuestion" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1054" name="RC-06" fullname="MissionSlice.Tests.ResumeCaseTests.RC-06" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1812058077" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000040" asserts="0">
+                <properties>
+                  <property name="Category" value="OpenQuestion" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1055" name="RC-07" fullname="MissionSlice.Tests.ResumeCaseTests.RC-07" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="702102779" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000042" asserts="0">
+                <properties>
+                  <property name="Category" value="OpenQuestion" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1056" name="RC-08" fullname="MissionSlice.Tests.ResumeCaseTests.RC-08" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1422243725" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000043" asserts="0">
+                <properties>
+                  <property name="Category" value="OpenQuestion" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1057" name="RC-09" fullname="MissionSlice.Tests.ResumeCaseTests.RC-09" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1681717779" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000041" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1058" name="RC-10" fullname="MissionSlice.Tests.ResumeCaseTests.RC-10" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="872536028" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000039" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1059" name="RC-11" fullname="MissionSlice.Tests.ResumeCaseTests.RC-11" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="788358403" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000039" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1060" name="RC-12" fullname="MissionSlice.Tests.ResumeCaseTests.RC-12" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="523834714" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000040" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1061" name="RC-13" fullname="MissionSlice.Tests.ResumeCaseTests.RC-13" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1131789550" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000042" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1062" name="RC-14" fullname="MissionSlice.Tests.ResumeCaseTests.RC-14" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1532713464" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000041" asserts="0">
+                <properties>
+                  <property name="Category" value="OpenQuestion" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1063" name="RC-15" fullname="MissionSlice.Tests.ResumeCaseTests.RC-15" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1986205290" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000046" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1064" name="RC-16" fullname="MissionSlice.Tests.ResumeCaseTests.RC-16" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1148960373" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000043" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1065" name="RC-17" fullname="MissionSlice.Tests.ResumeCaseTests.RC-17" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="684269085" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000044" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1066" name="RC-18" fullname="MissionSlice.Tests.ResumeCaseTests.RC-18" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1978907884" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000047" asserts="0">
+                <properties>
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1067" name="RC-19" fullname="MissionSlice.Tests.ResumeCaseTests.RC-19" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="1722131022" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000046" asserts="0">
+                <properties>
+                  <property name="Category" value="OpenQuestion" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+              <test-case id="1068" name="RC-20" fullname="MissionSlice.Tests.ResumeCaseTests.RC-20" methodname="Resume" classname="MissionSlice.Tests.ResumeCaseTests" runstate="Runnable" seed="2127021300" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.000047" asserts="0">
+                <properties>
+                  <property name="Category" value="OpenQuestion" />
+                  <property name="retryIteration" value="0" />
+                  <property name="repeatIteration" value="0" />
+                </properties>
+              </test-case>
+            </test-suite>
+          </test-suite>
+          <test-suite type="TestFixture" id="1070" name="ResumeMenuDataTests" fullname="MissionSlice.Tests.ResumeMenuDataTests" classname="MissionSlice.Tests.ResumeMenuDataTests" runstate="Runnable" testcasecount="1" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.005158" total="1" passed="1" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1071" name="MenuEntries_MatchTheCommittedResumeCases_InEveryField" fullname="MissionSlice.Tests.ResumeMenuDataTests.MenuEntries_MatchTheCommittedResumeCases_InEveryField" methodname="MenuEntries_MatchTheCommittedResumeCases_InEveryField" classname="MissionSlice.Tests.ResumeMenuDataTests" runstate="Runnable" seed="1600337366" result="Passed" start-time="2026-12-27 11:44:08Z" end-time="2026-12-27 11:44:08Z" duration="0.004704" asserts="0">
+              <properties>
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[Saving results to: /Users/Shared/minecraft-mission-home/Library/Application Support/DefaultCompany/minecraft/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>

@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<test-run id="2" testcasecount="30" result="Passed" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0" engine-version="3.5.0.0" clr-version="4.0.30319.42000" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:44:03Z" duration="25.8320919">
+  <test-suite type="TestSuite" id="1038" name="minecraft" fullname="minecraft" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:44:03Z" duration="25.832092" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0">
+    <properties>
+      <property name="platform" value="PlayMode" />
+    </properties>
+    <test-suite type="Assembly" id="1071" name="MissionSlice.Tests.PlayMode.dll" fullname="/Users/Shared/minecraft-mission-alt/Library/ScriptAssemblies/MissionSlice.Tests.PlayMode.dll" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:44:03Z" duration="25.828146" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0">
+      <properties>
+        <property name="_PID" value="94995" />
+        <property name="_APPDOMAIN" value="Unity Child Domain" />
+        <property name="platform" value="PlayMode" />
+        <property name="EditorOnly" value="False" />
+      </properties>
+      <test-suite type="TestSuite" id="1072" name="MissionSlice" fullname="MissionSlice" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:44:03Z" duration="25.827780" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0">
+        <properties />
+        <test-suite type="TestSuite" id="1073" name="Tests" fullname="MissionSlice.Tests" runstate="Runnable" testcasecount="30" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:44:03Z" duration="25.827600" total="30" passed="30" failed="0" inconclusive="0" skipped="0" asserts="0">
+          <properties />
+          <test-suite type="TestFixture" id="1039" name="MissionSlicePlayTests" fullname="MissionSlice.Tests.MissionSlicePlayTests" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" testcasecount="10" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:43:42Z" duration="5.256327" total="10" passed="10" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1044" name="CutOffWrite_InTheRunningMission_ThenRelaunch_ResumesTheLastGoodSave" fullname="MissionSlice.Tests.MissionSlicePlayTests.CutOffWrite_InTheRunningMission_ThenRelaunch_ResumesTheLastGoodSave" methodname="CutOffWrite_InTheRunningMission_ThenRelaunch_ResumesTheLastGoodSave" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" seed="1387963780" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:43:37Z" duration="0.090831" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSlice] Mission started: resumed case 'RC-12', from save True, position (97.300, 4.000, 31.500), standing on ''.
+[MissionSave] Save failed at WriteBytes; the previous save is untouched. SimulatedShutdownException: Simulated shutdown while writing 'mission_save.tmp': 77 of 163 bytes written.
+[MissionSlice] Mission started: resumed case 'last save', from save True, position (97.300, 4.000, 31.500), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1042" name="Menu_ContinueLastSave_IsDisabledWithoutAValidSave" fullname="MissionSlice.Tests.MissionSlicePlayTests.Menu_ContinueLastSave_IsDisabledWithoutAValidSave" methodname="Menu_ContinueLastSave_IsDisabledWithoutAValidSave" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" seed="436668472" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:43:37Z" duration="0.024938" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSave] Mission save is invalid (unknown format version 67305985 (expected 1)); starting the mission fresh.
+]]></output>
+            </test-case>
+            <test-case id="1043" name="Menu_ContinueLastSave_ResumesWhatIsInTheSaveFile_AndEscPathReturnsToTheMenu" fullname="MissionSlice.Tests.MissionSlicePlayTests.Menu_ContinueLastSave_ResumesWhatIsInTheSaveFile_AndEscPathReturnsToTheMenu" methodname="Menu_ContinueLastSave_ResumesWhatIsInTheSaveFile_AndEscPathReturnsToTheMenu" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" seed="477063832" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:43:37Z" duration="0.072107" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save enabled.
+[MissionSlice] Mission started: resumed case 'last save', from save True, position (104.800, 3.000, 38.200), standing on ''.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save enabled.
+]]></output>
+            </test-case>
+            <test-case id="1041" name="Menu_KeyboardSelection_MovesAndStopsAtTheEnds" fullname="MissionSlice.Tests.MissionSlicePlayTests.Menu_KeyboardSelection_MovesAndStopsAtTheEnds" methodname="Menu_KeyboardSelection_MovesAndStopsAtTheEnds" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" seed="1497721108" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:43:37Z" duration="0.022057" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+]]></output>
+            </test-case>
+            <test-case id="1040" name="Menu_ListsAll20QuitMoments_RC01ToRC20_AllOnScreenAt1280x720" fullname="MissionSlice.Tests.MissionSlicePlayTests.Menu_ListsAll20QuitMoments_RC01ToRC20_AllOnScreenAt1280x720" methodname="Menu_ListsAll20QuitMoments_RC01ToRC20_AllOnScreenAt1280x720" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" seed="2000250593" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:43:37Z" duration="0.025432" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+]]></output>
+            </test-case>
+            <test-case id="1049" name="Play_NoUndefeatedEnemyOrLoot_IsWithinReachOfAnyResumePositionOrSafePoint" fullname="MissionSlice.Tests.MissionSlicePlayTests.Play_NoUndefeatedEnemyOrLoot_IsWithinReachOfAnyResumePositionOrSafePoint" methodname="Play_NoUndefeatedEnemyOrLoot_IsWithinReachOfAnyResumePositionOrSafePoint" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" seed="1259659335" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:43:37Z" duration="0.031481" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSlice] Mission started: resumed case 'RC-01', from save True, position (-52.000, 12.000, 4.500), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1048" name="Play_PickUpLoot_OpenChest_FightAndDefeatAnEnemy_TakeDamage_EachShowsAndSaves" fullname="MissionSlice.Tests.MissionSlicePlayTests.Play_PickUpLoot_OpenChest_FightAndDefeatAnEnemy_TakeDamage_EachShowsAndSaves" methodname="Play_PickUpLoot_OpenChest_FightAndDefeatAnEnemy_TakeDamage_EachShowsAndSaves" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" seed="266115409" result="Passed" start-time="2026-12-27 11:43:37Z" end-time="2026-12-27 11:43:39Z" duration="1.562232" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSlice] Mission started: resumed case 'RC-01', from save True, position (-52.000, 12.000, 4.500), standing on ''.
+[MissionSlice] Exploring -> Combat
+[MissionSlice] Combat -> Exploring
+[MissionSlice] Mission started: resumed case 'last save', from save True, position (-37.000, 12.000, 14.000), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1046" name="Play_SuspendMidFallInPitA_ThenRelaunch_StandsOnSRP03_WithHealthUnchanged" fullname="MissionSlice.Tests.MissionSlicePlayTests.Play_SuspendMidFallInPitA_ThenRelaunch_StandsOnSRP03_WithHealthUnchanged" methodname="Play_SuspendMidFallInPitA_ThenRelaunch_StandsOnSRP03_WithHealthUnchanged" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" seed="505604201" result="Passed" start-time="2026-12-27 11:43:39Z" end-time="2026-12-27 11:43:40Z" duration="0.998538" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSlice] Mission started: resumed case 'RC-09', from save True, position (56.200, 10.000, 21.900), standing on ''.
+[MissionSlice] Exploring -> Falling
+[MissionSlice] Mission started: resumed case 'last save', from save True, position (58.000, 10.000, 22.000), standing on 'SRP-03 Pit A near ledge'.
+]]></output>
+            </test-case>
+            <test-case id="1047" name="Play_SuspendMidJumpInTheMineshaft_ThenRelaunch_StandsOnTheGroundBelow_NotAtSpawn" fullname="MissionSlice.Tests.MissionSlicePlayTests.Play_SuspendMidJumpInTheMineshaft_ThenRelaunch_StandsOnTheGroundBelow_NotAtSpawn" methodname="Play_SuspendMidJumpInTheMineshaft_ThenRelaunch_StandsOnTheGroundBelow_NotAtSpawn" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" seed="1732590516" result="Passed" start-time="2026-12-27 11:43:40Z" end-time="2026-12-27 11:43:40Z" duration="0.096356" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSlice] Mission started: resumed case 'RC-13', from save True, position (104.800, 3.000, 38.200), standing on ''.
+[MissionSlice] Mission started: resumed case 'last save', from save True, position (104.800, 3.000, 38.200), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1045" name="Play_WalkingOffThePitALedge_IsAFall_AndThePitFloorKills" fullname="MissionSlice.Tests.MissionSlicePlayTests.Play_WalkingOffThePitALedge_IsAFall_AndThePitFloorKills" methodname="Play_WalkingOffThePitALedge_IsAFall_AndThePitFloorKills" classname="MissionSlice.Tests.MissionSlicePlayTests" runstate="Runnable" seed="1399378677" result="Passed" start-time="2026-12-27 11:43:40Z" end-time="2026-12-27 11:43:42Z" duration="2.322995" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSlice] Mission started: resumed case 'RC-09', from save True, position (56.200, 10.000, 21.900), standing on ''.
+[MissionSlice] Exploring -> Falling
+[MissionSlice] Falling -> Dead
+]]></output>
+            </test-case>
+          </test-suite>
+          <test-suite type="TestFixture" id="1050" name="ResumeCasePlayTests" fullname="MissionSlice.Tests.ResumeCasePlayTests" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" testcasecount="20" result="Passed" start-time="2026-12-27 11:43:42Z" end-time="2026-12-27 11:44:03Z" duration="20.570385" total="20" passed="20" failed="0" inconclusive="0" skipped="0" asserts="0">
+            <properties />
+            <test-case id="1051" name="RC-01" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-01" methodname="RC_01" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="1038024632" result="Passed" start-time="2026-12-27 11:43:42Z" end-time="2026-12-27 11:43:43Z" duration="1.033529" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-01', from save True, position (-52.000, 12.000, 4.500), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1052" name="RC-02" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-02" methodname="RC_02" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="1654762291" result="Passed" start-time="2026-12-27 11:43:43Z" end-time="2026-12-27 11:43:44Z" duration="1.027544" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-02', from save True, position (-44.250, 12.000, 6.100), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1053" name="RC-03" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-03" methodname="RC_03" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="1827907933" result="Passed" start-time="2026-12-27 11:43:44Z" end-time="2026-12-27 11:43:45Z" duration="1.025621" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-03', from save True, position (-33.800, 12.000, 9.400), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1054" name="RC-04" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-04" methodname="RC_04" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="583589631" result="Passed" start-time="2026-12-27 11:43:45Z" end-time="2026-12-27 11:43:46Z" duration="1.026309" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-04', from save True, position (-24.600, 12.000, 11.200), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1055" name="RC-05" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-05" methodname="RC_05" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="1716879205" result="Passed" start-time="2026-12-27 11:43:46Z" end-time="2026-12-27 11:43:47Z" duration="1.026989" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-05', from save True, position (-16.400, 18.000, 12.750), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1056" name="RC-06" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-06" methodname="RC_06" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="716732102" result="Passed" start-time="2026-12-27 11:43:47Z" end-time="2026-12-27 11:43:48Z" duration="1.025853" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-06', from save True, position (8.350, 18.000, 14.200), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1057" name="RC-07" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-07" methodname="RC_07" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="266290727" result="Passed" start-time="2026-12-27 11:43:48Z" end-time="2026-12-27 11:43:49Z" duration="1.029461" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-07', from save True, position (31.100, 18.000, 16.800), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1058" name="RC-08" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-08" methodname="RC_08" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="1442592934" result="Passed" start-time="2026-12-27 11:43:49Z" end-time="2026-12-27 11:43:51Z" duration="1.027336" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-08', from save True, position (46.500, 18.000, 19.300), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1059" name="RC-09" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-09" methodname="RC_09" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="1374085482" result="Passed" start-time="2026-12-27 11:43:51Z" end-time="2026-12-27 11:43:52Z" duration="1.030464" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-09', from save True, position (56.200, 10.000, 21.900), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1060" name="RC-10" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-10" methodname="RC_10" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="690467289" result="Passed" start-time="2026-12-27 11:43:52Z" end-time="2026-12-27 11:43:53Z" duration="1.029237" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-10', from save True, position (58.000, 10.000, 22.000), standing on 'SRP-03 Pit A near ledge'.
+]]></output>
+            </test-case>
+            <test-case id="1061" name="RC-11" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-11" methodname="RC_11" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="713777643" result="Passed" start-time="2026-12-27 11:43:53Z" end-time="2026-12-27 11:43:54Z" duration="1.027801" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-11', from save True, position (88.400, 10.000, 25.600), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1062" name="RC-12" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-12" methodname="RC_12" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="1296738365" result="Passed" start-time="2026-12-27 11:43:54Z" end-time="2026-12-27 11:43:55Z" duration="1.028510" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-12', from save True, position (97.300, 4.000, 31.500), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1063" name="RC-13" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-13" methodname="RC_13" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="276561004" result="Passed" start-time="2026-12-27 11:43:55Z" end-time="2026-12-27 11:43:56Z" duration="1.028705" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-13', from save True, position (104.800, 3.000, 38.200), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1064" name="RC-14" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-14" methodname="RC_14" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="1826199168" result="Passed" start-time="2026-12-27 11:43:56Z" end-time="2026-12-27 11:43:57Z" duration="1.028808" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-14', from save True, position (112.600, 2.500, 44.750), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1065" name="RC-15" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-15" methodname="RC_15" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="786212491" result="Passed" start-time="2026-12-27 11:43:57Z" end-time="2026-12-27 11:43:58Z" duration="1.028527" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-15', from save True, position (126.900, 2.000, 55.400), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1066" name="RC-16" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-16" methodname="RC_16" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="1048701663" result="Passed" start-time="2026-12-27 11:43:58Z" end-time="2026-12-27 11:43:59Z" duration="1.027722" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-16', from save True, position (133.400, 4.000, 63.100), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1067" name="RC-17" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-17" methodname="RC_17" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="34109780" result="Passed" start-time="2026-12-27 11:43:59Z" end-time="2026-12-27 11:44:00Z" duration="1.028947" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-17', from save True, position (132.000, 4.000, 62.000), standing on 'SRP-05 Pit B rim ledge'.
+]]></output>
+            </test-case>
+            <test-case id="1068" name="RC-18" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-18" methodname="RC_18" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="1621859225" result="Passed" start-time="2026-12-27 11:44:00Z" end-time="2026-12-27 11:44:01Z" duration="1.029341" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-18', from save True, position (146.200, 6.000, 70.300), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1069" name="RC-19" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-19" methodname="RC_19" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="387889543" result="Passed" start-time="2026-12-27 11:44:01Z" end-time="2026-12-27 11:44:02Z" duration="1.028038" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-19', from save True, position (158.750, 5.500, 78.600), standing on ''.
+]]></output>
+            </test-case>
+            <test-case id="1070" name="RC-20" fullname="MissionSlice.Tests.ResumeCasePlayTests.RC-20" methodname="RC_20" classname="MissionSlice.Tests.ResumeCasePlayTests" runstate="Runnable" seed="191645399" result="Passed" start-time="2026-12-27 11:44:02Z" end-time="2026-12-27 11:44:03Z" duration="1.028294" asserts="0">
+              <properties>
+                <property name="_JOINTYPE" value="UnityCombinatorial" />
+                <property name="retryIteration" value="0" />
+                <property name="repeatIteration" value="0" />
+              </properties>
+              <output><![CDATA[[MissionSave] No mission save found; starting the mission fresh.
+[ResumeMenu] Showing 20 quit moments, RC-01 to RC-20. Continue last save disabled.
+[MissionSlice] Mission started: resumed case 'RC-20', from save True, position (171.400, 5.000, 85.200), standing on ''.
+Saving results to: /Users/Shared/minecraft-mission-home/Library/Application Support/DefaultCompany/minecraft/TestResults.xml
+]]></output>
+            </test-case>
+          </test-suite>
+        </test-suite>
+      </test-suite>
+    </test-suite>
+  </test-suite>
+</test-run>
